@@ -1,0 +1,15 @@
+### Gradle ###
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### IntelliJ Java output (keep scoped to api) ###
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### Local Spring overrides (optional) ###
+src/main/resources/application-local.yml
+src/main/resources/application-local.properties
